@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff7fa">
+<title>A Little Note For You</title>
+<style>
+:root{--pink:#f6a9bd;--rose:#d85d83;--ink:#59424d;--paper:#fffdfd;--muted:#927985;--line:#f2dce4}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 15% 10%,#ffe8ef 0,transparent 28%),radial-gradient(circle at 90% 35%,#f7eaff 0,transparent 28%),#fff9fb;color:var(--ink);font-family:Georgia,"Times New Roman",serif;overflow-x:hidden}
+button{font:inherit;cursor:pointer}.wrap{width:min(920px,92%);margin:auto}.screen{min-height:100svh;display:grid;place-items:center;padding:50px 0;position:relative}.card{background:#ffffffd9;border:1px solid #f4dce5;border-radius:28px;box-shadow:0 18px 60px #b75b7918;padding:clamp(24px,5vw,48px);text-align:center;width:min(690px,100%);backdrop-filter:blur(10px)}
+.kicker{font:700 11px/1.4 Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--rose)}h1,h2{font-weight:normal;margin:12px 0;color:#75485a}h1{font-size:clamp(36px,8vw,66px);line-height:1.02}h2{font-size:clamp(30px,6vw,46px)}p{line-height:1.8;color:#806b75}.sub{font-size:17px;max-width:490px;margin:14px auto 24px}.btn{border:0;border-radius:999px;padding:13px 23px;background:var(--rose);color:white;box-shadow:0 8px 20px #d85d8333;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.04)}.btn.secondary{background:#fff;color:var(--rose);border:1px solid #f0cbd8;box-shadow:none}.tiny{font:12px Arial,sans-serif;color:#a28c95}.bunny{font-size:72px;display:block;filter:drop-shadow(0 8px 8px #dca4b533);animation:bob 2.6s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-9px) rotate(3deg)}}.heart{position:fixed;pointer-events:none;color:#ef9db6;opacity:.38;animation:float 12s linear infinite;z-index:-1}@keyframes float{from{transform:translateY(105vh) rotate(0)}to{transform:translateY(-15vh) rotate(35deg)}}.steps{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:25px 0}.pill{font:12px Arial,sans-serif;padding:8px 12px;border:1px solid var(--line);border-radius:99px;color:#9a6d7d;background:#fff}.section{padding:70px 0}.sectionhead{text-align:center;margin-bottom:28px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.note{background:white;border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 10px 30px #b75b790c}.note .emoji{font-size:32px}.note h3{font-weight:normal;color:#87556a;margin:10px 0 4px}.note p{font-size:14px;margin:6px 0}.photo{aspect-ratio:4/5;border-radius:16px;background:linear-gradient(145deg,#fff0f5,#f6eaff);border:1px dashed #e8b7c8;display:grid;place-items:center;overflow:hidden;position:relative}.photo img{width:100%;height:100%;object-fit:cover}.photo span{font:13px Arial,sans-serif;color:#a27b89;padding:15px}.photo input{position:absolute;inset:0;opacity:0;cursor:pointer}.memory{background:white;border:1px solid var(--line);border-radius:22px;padding:12px;box-shadow:0 10px 30px #b75b790c}.memory p{text-align:center;font-size:14px;margin:10px 4px 4px}.clip video{width:100%;display:block;border-radius:16px;background:#f7e5eb;aspect-ratio:9/16;object-fit:cover}.clip{background:white;border:1px solid var(--line);border-radius:22px;padding:12px;box-shadow:0 10px 30px #b75b790c}.letter{background:#fffaf0;border:1px solid #f0dfc3;border-radius:8px;padding:clamp(24px,5vw,46px);text-align:left;box-shadow:0 14px 35px #9d7b4c14;position:relative}.letter:before{content:"";position:absolute;inset:10px;border:1px solid #f1e5d2;pointer-events:none}.letter p{color:#78695d}.meter{height:12px;background:#f7e5eb;border-radius:99px;overflow:hidden;margin:20px 0}.meter>div{height:100%;width:0;background:linear-gradient(90deg,#f5a9bf,#d85d83);transition:width .5s}.choices{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}.hidden{display:none!important}.footer{text-align:center;padding:35px 10px;color:#b0919e;font:12px Arial,sans-serif}
+@media(max-width:600px){.grid{grid-template-columns:1fr}.section{padding:48px 0}.card{border-radius:22px}}
+</style>
+</head>
+<body>
+<div id="floating"></div>
+<main>
+<section class="screen" id="top">
+ <div class="wrap"><div class="card">
+  <span class="kicker">a small page, made with care</span>
+  <span class="bunny">🐰</span>
+  <h1 id="headline">Hey, you.</h1>
+  <p class="sub" id="intro">I made a little corner of the internet for a few things I wanted to say.</p>
+  <button class="btn" onclick="document.querySelector('#begin').scrollIntoView({behavior:'smooth'})">Open your little surprise <span>♡</span></button>
+  <div class="steps"><span class="pill">a few honest words</span><span class="pill">some sweet moments</span><span class="pill">one tiny surprise</span></div>
+  <div class="tiny">take your time. there's no rush.</div>
+ </div></div>
+</section>
+<section class="section" id="begin"><div class="wrap">
+ <div class="sectionhead"><div class="kicker">first, something honest</div><h2>I know today wasn’t okay.</h2><p>I’m sorry I messed up a lot today, Krithi. I know saying sorry doesn’t undo it, but I don’t want to brush it aside or pretend it didn’t matter.</p></div>
+ <div class="grid">
+  <article class="note"><div class="emoji">🌷</div><h3>I am listening</h3><p>I want to understand how today felt for you, without interrupting or getting defensive.</p></article>
+  <article class="note"><div class="emoji">🧸</div><h3>I take responsibility</h3><p>I’m sorry for the ways I made things harder today. I own that.</p></article>
+  <article class="note"><div class="emoji">☁️</div><h3>No pressure</h3><p>You don't owe me an instant reply, reassurance, or forgiveness.</p></article>
+  <article class="note"><div class="emoji">💗</div><h3>Actions matter</h3><p>If I say I'll do better, I want that to show in what I actually do.</p></article>
+ </div>
+</div></section>
+<section class="section"><div class="wrap">
+ <div class="sectionhead"><div class="kicker">little snapshots</div><h2>Some sweet moments</h2><p>A little collection of moments, starting with this one. You can add more photos in the file.</p></div>
+ <div class="grid">
+  <div class="memory"><div class="photo"><img src="media/krithi-photo.jpg" alt="A favourite photo"></div><p>A little face that deserves all the gentleness ♡</p></div>
+  <div class="memory"><label class="photo"><span>＋ Add another photo</span><input type="file" accept="image/*" onchange="loadPhoto(this)"></label><p>A moment that still makes me smile</p></div>
+  <div class="memory"><label class="photo"><span>＋ Add another photo</span><input type="file" accept="image/*" onchange="loadPhoto(this)"></label><p>One for the memory box</p></div>
+  <div class="memory"><label class="photo"><span>＋ Add another photo</span><input type="file" accept="image/*" onchange="loadPhoto(this)"></label><p>And this little favourite</p></div>
+ </div>
+</div></section>
+<section class="section"><div class="wrap">
+ <div class="sectionhead"><div class="kicker">little moments in motion</div><h2>A few tiny clips</h2><p>Some moments are better kept moving. ♡</p></div>
+ <div class="grid">
+  <div class="clip"><video controls playsinline preload="metadata" poster="media/krithi-photo.jpg"><source src="media/moment-1.mp4" type="video/mp4"></video><p>Little moment one ♡</p></div>
+  <div class="clip"><video controls playsinline preload="metadata" poster="media/krithi-photo.jpg"><source src="media/moment-2.mp4" type="video/mp4"></video><p>Little moment two ♡</p></div>
+  <div class="clip"><video controls playsinline preload="metadata" poster="media/krithi-photo.jpg"><source src="media/moment-3.mp4" type="video/mp4"></video><p>Little moment three ♡</p></div>
+  <div class="clip"><video controls playsinline preload="metadata" poster="media/krithi-photo.jpg"><source src="media/moment-4.mp4" type="video/mp4"></video><p>One more favourite ♡</p></div>
+ </div>
+</div></section>
+<section class="section"><div class="wrap">
+ <div class="sectionhead"><div class="kicker">a note from me</div><h2>A little letter</h2></div>
+ <div class="letter">
+  <div class="kicker">read whenever you feel like it ♡</div>
+  <p id="letterText">Krithi, I’m genuinely sorry for how I handled things today. I know I messed up in more ways than one, and I hate that my actions may have made your day heavier.</p>
+  <p>I’m not writing this to make excuses or to ask you to instantly feel better. I just want you to know that I recognise I got things wrong, and I should have been more thoughtful with my words and actions.</p>
+  <p>You matter to me, and so do your feelings. I’ll try to show that through what I do, not just through a paragraph on a screen. Take the time you need — you don’t have to reply right away.</p>
+  <p>With care,<br><strong id="signature">Someone who means this</strong></p>
+ </div>
+</div></section>
+<section class="section"><div class="wrap"><div class="card">
+ <div class="kicker">a tiny interactive thing</div><span class="bunny">🐻‍❄️</span><h2>Forgiveness isn't a button.</h2>
+ <p>So this isn't asking you to forgive me. It's just a reminder that you get to decide what feels right for you.</p>
+ <div class="meter"><div id="meterFill"></div></div><p id="meterText" class="tiny">No pressure. No countdown. Just your choice.</p>
+ <div class="choices"><button class="btn secondary" onclick="meter(0)">I need time</button><button class="btn secondary" onclick="meter(50)">I'm thinking</button><button class="btn" onclick="meter(100)">I'm ready to talk</button></div>
+ <p class="tiny" style="margin-top:22px">Your choice is valid, whichever one it is.</p>
+ </div></div></section>
+<section class="screen"><div class="wrap"><div class="card">
+ <span class="bunny">💌</span><div class="kicker">that's everything for now</div><h2>Thank you for reading.</h2>
+ <p>I hope the rest of your day is gentle. Sending a little kindness your way ♡</p>
+ <button class="btn" onclick="window.scrollTo({top:0,behavior:'smooth'})">Read it again</button>
+ </div><div class="footer">made with care · just for you</div></div></section>
+</main>
+<script>
+// PERSONALISE THESE LINES. Keep the quotation marks.
+const SETTINGS = {
+  recipient: "For Krithi ♡",
+  intro: "A tiny, soft corner of the internet, made just for you. I have a few things I want to say — properly this time.",
+  sender: "Melvin"
+};
+document.getElementById("headline").textContent = SETTINGS.recipient;
+document.getElementById("intro").textContent = SETTINGS.intro;
+document.getElementById("signature").textContent = SETTINGS.sender;
+const floatBox=document.getElementById('floating');
+for(let i=0;i<15;i++){let s=document.createElement('span');s.className='heart';s.textContent=['♡','✦','♥'][i%3];s.style.left=(Math.random()*100)+'%';s.style.animationDelay=(-Math.random()*12)+'s';s.style.fontSize=(12+Math.random()*18)+'px';floatBox.appendChild(s)}
+function loadPhoto(input){if(!input.files||!input.files[0])return;const img=document.createElement('img');img.src=URL.createObjectURL(input.files[0]);const box=input.parentElement;box.querySelector('span').classList.add('hidden');const old=box.querySelector('img');if(old)old.remove();box.appendChild(img)}
+function meter(n){document.getElementById('meterFill').style.width=n+'%';document.getElementById('meterText').textContent=n===0?'Take all the time you need.':n===50?'It is okay to be unsure.':"Whenever you're ready, a conversation can start gently."}
+</script>
+</body></html>
